@@ -60,7 +60,7 @@ const rubles = 15000
 const result = (rubles / rate);
 console.log('Сумма в долларах: ', result.toFixed(2));
 
-// пара 23 условия и циклы//
+// пара 22 условия и циклы//
 const userNumber = Number(prompt('Введите целое число'));
 if (Number.isNaN(userNumber)) {
     console.log('Это не число');
@@ -125,3 +125,57 @@ while (k <= n) {
     k = k + 1;
 }
 console.log(`Сумма чисел от 1 до ${n}: ${sum}`);
+// пара 23//
+function greet(name) {
+    return `Привет, ${name}!`;
+}
+console.log(greet('Анна'));
+console.log(greet('Пётр'));
+function isEven(number) {
+    return number % 2 === 0;
+}
+console.log(isEven(10));
+console.log(isEven(7));
+
+const square = (x) => x * x;
+const celsiusToFahrenheit = (c) => c * 9 / 5 + 32;
+const addNumbers = (a, b) => a + b;
+
+console.log(square(7));
+console.log(celsiusToFahrenheit(20));
+console.log(addNumbers(2, 3));
+//задача 11 массивы//
+const subjects = ['математика', 'Информатика', 'физика'];
+console.log(subjects.length);
+console.log(subjects[0]);
+console.log(subjects[subjects.length - 1]);
+
+subjects.push('История');
+console.log(subjects);
+const removed = subjects.pop();
+console.log('Удалили:', removed);
+
+const numbers = [3, 8, 12, 5, 20, 1];
+const doubled = numbers.map((x) => x * 2);
+const big = numbers.filter((x) => x > 5);
+console.log(doubled);
+console.log(big);
+console.log(numbers);
+
+//самостоятельно//
+function getAverage(arr) {
+    if (arr.length === 0) return 0;
+    let sum = 0;
+    for (let i = 0; i< arr.length; i++) {
+        sum += arr[i];
+    }
+    return sum / arr.length;
+}
+function analyzeGrades(list) {
+    const count = list.length;
+    const average = getAverage(list);
+    console.log(`1. Количество оценок: ${count}`);
+    console.log(`2. Средний балл: ${average.toFixed(2)}`);
+}
+const myGrades = [4, 5, 3, 5, 4, 4];
+analyzeGrades(myGrades);
