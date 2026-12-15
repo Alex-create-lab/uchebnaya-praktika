@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проверка форм</title>
+  <script src="js/form.js" defer></script>
+  <style>
+  body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  label,
+  input {
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  input {
+    padding: 6px;
+    width: 250px;
+  }
+
+  button {
+    padding: 6px 12px;
+    margin-right: 5px;
+    cursor: pointer;
+  }
+
+  .error {
+    color: red;
+    font-weight: bold;
+  }
+
+  .success {
+    color: green;
+    font-weight: bold;
+  }
+
+  body.dark {
+    background: #121826;
+    color: #e2e8f0;
+  }
+</style>
+</head>
+<body>
+
+  <h1>Регистрация студента</h1>
+
+  <form id="registration-form" novalidate>
+    <label for="student-name">Имя</label>
+    <input type="text" id="student-name">
+
+    <label for="student-email">Email</label>
+    <input type="email" id="student-email">
+
+    <label for="student-password">Пароль</label>
+    <input type="password" id="student-password">
+
+    <button type="submit">Проверить данные</button>
+  </form>
+
+  <p id="result"></p>
+
+  <h2>Настройки пользователя</h2>
+
+  <button id="save-name">Сохранить имя</button>
+  <button id="show-name">Показать имя</button>
+  <button id="delete-name">Удалить имя</button>
+
+  <p id="saved-result"></p>
+  <label for="student-group">Группа</label>
+  <input type="text" id="student-group">
+
+  <button id="save-group">Сохранить группу</button>
+  <button id="show-group">Показать группу</button>
+
+  <p id="saved-group-result"></p>
+
+
+  <h2>Тема оформления</h2>
+
+  <button id="theme-btn">Переключить тему</button>
+    <p id="theme-status"></p>
+
+  <h2>Мои настройки</h2>
+
+  <label for="fav-lang">Любимый язык программирования</label>
+  <input type="text" id="fav-lang">
+
+  <button id="save-lang">Сохранить</button>
+  <button id="load-lang">Показать</button>
+  <button id="clear-lang">Очистить</button>
+
+  <p id="lang-result"></p>
+
+</body>
+</html>
